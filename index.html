@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>من سيربح كرة القدم</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container no-select">
+        <div class="header">
+            <h1>من سيربح كرة القدم</h1>
+            <div class="level-indicator">المستوى: <span id="currentLevel">1</span> من 15</div>
+        </div>
+        
+        <div class="prize-display">
+            الجائزة الحالية: <span id="currentPrize">100 جنيه</span>
+        </div>
+        
+        <div class="progress-bar">
+            <div class="progress" id="progress"></div>
+        </div>
+        
+        <div class="lifelines">
+            <div class="lifeline" id="fiftyFiftyBtn">50:50</div>
+            <div class="lifeline" id="askAudienceBtn">جمهور</div>
+        </div>
+        
+        <div class="question-container">
+            <div id="question">سؤال كرة القدم سيظهر هنا</div>
+        </div>
+        
+        <div class="options-container">
+            <button class="option" id="optionA">الإجابة أ</button>
+            <button class="option" id="optionB">الإجابة ب</button>
+            <button class="option" id="optionC">الإجابة ج</button>
+            <button class="option" id="optionD">الإجابة د</button>
+        </div>
+        
+        <div class="controls">
+            <button id="restart">اللعب مرة أخرى</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
